@@ -1,0 +1,123 @@
+/* Estilos Generales (alternate.css) PARA LOS ESTILOS QUE NO TIENE FONDO ES 
+DECIR PARA EL CONTENIDO DE LAS PANTALLAS DE TODOS LOS USUARIOS*/
+
+:root {
+    /* Paleta de Colores */
+    --color-primary: #0678BF;
+    --color-secondary: #353F5A;
+    --color-light: #F2F2F2e6;
+    --color-input-bg: #f3f3f3;
+    --color-input-text: #333;
+    --color-label: #eaeaea;
+    --color-text-primary: #333;
+    --color-button-hover: #555;
+    --color-focus-outline: #444444;
+}
+
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-light);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main {
+   
+    border-radius: 5px;
+    min-height: calc(100vh - 100px);
+    padding: 20px;
+}
+
+/* Estilos para el contenedor principal */
+.container {
+    margin-top: 70px; /* Deja espacio para el header fijo */
+    padding: 20px;
+    width: 100%;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Etiquetas */
+label {
+    font-weight: bold;
+    font-size: 14px;
+    color: var(--color-text-primary);
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #fff;
+    color: var(--color-input-text);
+}
+
+input:focus {
+    outline: 2px solid var(--color-focus-outline);
+    box-shadow: 0px 0px 5px rgba(58, 58, 106, 0.5);
+}
+
+/* Botones */
+.btn-primary, .btn-submit {
+    border-radius: 30px;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: var(--color-secondary);
+    color: var(--color-text-primary);
+}
+
+.btn-primary:hover, .btn-submit:hover {
+    background-color: var(--color-button-hover);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Ajustes responsivos */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .login-box {
+        max-width: 90%;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    .btn-primary, .btn-submit {
+        font-size: 14px;
+        padding: 10px;
+    }
+}

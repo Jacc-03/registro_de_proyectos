@@ -1,0 +1,130 @@
+/* iniciar_sesion_diseño.css (antes login.css) */
+
+/* Contenedor general del login */
+.login-container {
+    /* Puedes cambiar la imagen, o usar la del layout principal */
+    /* Si usas la del layout principal, quizá no necesites repetirla. */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Caja de login */
+.login-box {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    max-width: 350px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+}
+
+/* Logo */
+.login-logo img {
+    max-width: 120px;
+    margin-bottom: 15px;
+}
+
+/* Estilo de los labels */
+.form-label {
+    display: block;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-size: 14px;
+}
+
+/* Grupo de entrada (icono + campo de texto) */
+.input-group {
+    margin-bottom: 1.2rem;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 0.4rem;
+    background-color: #fff;
+    position: relative;
+}
+
+.input-field i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+.input-field input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 0.4rem;
+    padding-left: 30px;
+    font-size: 14px;
+}
+
+/* Botón de iniciar sesión */
+.login-button button {
+    background-color: #3490dc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 15px;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+.login-button button:hover {
+    background-color: #2779bd;
+}
+
+/* Opciones de abajo (recuperar contraseña, registro) */
+.login-options {
+    margin-top: 1rem;
+    text-align: left;
+}
+
+.underline-link {
+    color: #1B2C5E;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: text-decoration 0.3s ease;
+}
+
+.underline-link:hover {
+    text-decoration: underline;
+}
+
+.no-account-text {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    text-align: left;
+}
+
+/* Mensajes de error */
+.error-message {
+    color: red;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .login-box {
+        max-width: 300px;
+    }
+    .login-logo img {
+        max-width: 100px;
+    }
+}

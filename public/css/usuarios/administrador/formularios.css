@@ -1,0 +1,69 @@
+/* Contenedor general del formulario */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; /* Espaciado entre los campos */
+    justify-content: space-between; /* Distribuye las columnas de forma uniforme */
+}
+
+/* Cada grupo de campos (label + input) */
+.form-group {
+    width: calc(50% - 20px); /* Ocupa la mitad del formulario menos el espacio del gap */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Campos de entrada y etiquetas */
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+}
+
+/* Botón de envío (alineado al centro del formulario) */
+.form-group-boton {
+    width: 30%; /* Botón ocupa todo el ancho */
+    display: flex;
+    justify-content: le; /* Centra el botón horizontalmente */
+    margin-top: 20px;
+}
+
+.btn-submit {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+/* Estilo para el botón de Editar */
+.btn-editar {
+    background-color: #FFC107; /* Amarillo */
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-editar:hover {
+    background-color: #FFA000; /* Amarillo más oscuro */
+}
+
+

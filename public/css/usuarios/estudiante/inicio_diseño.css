@@ -1,0 +1,226 @@
+/*--------------------------------------------------------------
+# General
+--------------------------------------------------------------*/
+:root {
+    scroll-behavior: smooth;
+    /* Paleta de Colores */
+    --color-primary: #4154f1;
+    --color-secondary: #012970;
+    --color-background: #F2F2F2;
+    --color-text: #444444;
+    --color-breadcrumb: #899bbd;
+    --color-breadcrumb-hover: #51678f;
+    --color-welcome-title: #2a2a86;
+    --color-card-text: #4a4a4a;
+    --color-divider: #d1d1d1;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    background: var(--color-background);
+    color: var(--color-text);
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+a:hover {
+    color: #717ff5;
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Nunito", sans-serif;
+}
+
+/*--------------------------------------------------------------
+# Main Section
+--------------------------------------------------------------*/
+
+.pagetitle {
+    margin-bottom: 10px;
+}
+
+.pagetitle h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-secondary);
+}
+
+/*--------------------------------------------------------------
+# Breadcrumb Styles
+--------------------------------------------------------------*/
+.breadcrumb {
+    font-size: 14px;
+    color: #666;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.breadcrumb-item {
+    display: inline-flex;
+    align-items: center;
+}
+
+.breadcrumb-item span {
+    margin: 0 8px;
+    color: #333;
+    font-weight: normal;
+}
+
+.breadcrumb a {
+    color: #666;
+    transition: 0.3s;
+}
+
+.breadcrumb a:hover {
+    color:  #333;
+}
+
+.breadcrumb .active {
+    color:  #333;
+    font-weight: 600;
+}
+
+/*--------------------------------------------------------------
+# Welcome Section
+--------------------------------------------------------------*/
+.welcome-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.welcome-banner {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.welcome-section {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.welcome-title {
+    color: var(--color-welcome-title);
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-text {
+    color: var(--color-card-text);
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/*--------------------------------------------------------------
+# Divider
+--------------------------------------------------------------*/
+.section-divider {
+    width: 100%;
+    margin: 2rem auto;
+    border-top: 1px solid var(--color-divider);
+}
+
+/*--------------------------------------------------------------
+# Projects Category Section
+--------------------------------------------------------------*/
+.projects-category {
+    padding: 0rem 0;
+}
+
+.projects-title {
+    font-size: 1.8rem;
+    color: #2a2a86;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+
+/* Styles for Project Cards */
+.project-card {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    width: 290px; /* Tamaño cuadrado */
+    height: 360px; /* Tamaño cuadrado */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+}
+
+.project-card .card-title {
+    font-size: 1.5rem;
+    color: var(--color-welcome-title);
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.project-card .card-text {
+    color: var(--color-card-text);
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+/* Alineación de cards en una fila */
+.row {
+    gap: 20px; /* Espacio entre las cards */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/*--------------------------------------------------------------
+# Responsive Adjustments
+--------------------------------------------------------------*/
+@media (max-width: 768px) {
+    .welcome-title {
+        font-size: 1.8rem;
+    }
+
+    .projects-title {
+        font-size: 1.6rem;
+    }
+
+    .project-card .card-title {
+        font-size: 1.3rem;
+    }
+
+    .welcome-banner {
+        max-width: 100%;
+    }
+
+    .section-divider {
+        width: 90%;
+    }
+
+    /* Ajuste para pantallas pequeñas: cambiar a una columna */
+    .row {
+        flex-direction: column;
+        align-items: center;
+    }
+} 
+
+
+img.welcome-banner {
+    HEIGHT: 280PX;
+}
+

@@ -1,0 +1,84 @@
+/* principal_diseño.css (renombrado de main.css) */
+
+/* Paleta de Colores */
+:root {
+    --color-primary: #0678BF;
+    --color-secondary: #353F5A;
+    --color-light: #F2F2F2e6;
+    --color-input-bg: #000000;
+    --color-input-text: #333;
+    --color-label: #eaeaea;
+    --color-text-primary: #000000;
+    --color-button-hover: #555;
+    --color-focus-outline: #444444;
+}
+
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Ajustar la ruta de la imagen de fondo si es necesario */
+    background: url('../../img/fondos/background_2.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Ajusta aquí el resto de tus estilos generales */
+label {
+    font-weight: bold;
+    font-size: 14px;
+    color: rgba(0, 0, 0, 1);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    color: var(--color-input-bg);
+}
+
+input:focus {
+    outline: 2px solid var(--color-focus-outline);
+    box-shadow: 0px 0px 5px rgba(58, 58, 106, 0.5);
+}
+
+.btn-primary, .btn-submit {
+    border-radius: 30px;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: var(--color-secondary);
+    color: var(--color-text-primary);
+}
+
+.btn-primary:hover, .btn-submit:hover {
+    background-color: var(--color-button-hover);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+    .login-box {
+        max-width: 90%;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 20px;
+    }
+    label {
+        font-size: 14px;
+    }
+    .btn-primary, .btn-submit {
+        font-size: 14px;
+        padding: 10px;
+    }
+}

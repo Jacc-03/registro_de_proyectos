@@ -1,0 +1,41 @@
+/* archivo: /registro_de_proyectos/public/css/layouts/secundario_diseño.css */
+
+/* Paleta de colores de ejemplo */
+:root {
+    --color-primary: #0678BF;
+    --color-secondary: #353F5A;
+    --color-light: #F2F2F2e6;
+    --color-text-primary: #333;
+    --color-button-hover: #555;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+    background-color: var(--color-light);
+    display: flex;
+    justify-content: center;
+  
+}
+
+.container {
+    margin-top: 70px; /* Deja espacio para el header fijo */
+    padding: 20px;
+    width: 100%;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main {
+   
+    border-radius: 5px;
+    min-height: calc(100vh - 100px);
+    padding: 20px;
+}

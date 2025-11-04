@@ -1,0 +1,58 @@
+/* error_verificacion_diseño.css */
+
+/* Contenedor principal */
+.error-verificacion-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Caja */
+.error-verificacion-box {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    font-family: 'Arial', sans-serif;
+}
+
+.error-verificacion-box h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.error-verificacion-box p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .error-verificacion-box {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .error-verificacion-box {
+        padding: 1rem;
+    }
+    .error-verificacion-box h2 {
+        font-size: 18px;
+    }
+    .error-verificacion-box p {
+        font-size: 13px;
+    }
+}

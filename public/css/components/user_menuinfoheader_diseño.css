@@ -1,0 +1,237 @@
+/* archivo: /registro_de_proyectos/public/css/components/user_menuinfoheader_diseño.css */
+
+/* Header principal */
+.user-info-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.menu-toggle {
+    font-size: 1.5em;
+    background: none;
+    border: none;
+    color: #333;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+.logo {
+    height: 42px;
+    margin-left: 20px;
+    margin-right: 15px;
+}
+
+.system-title {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+}
+
+/* Box de búsqueda (opcional) */
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    padding: 5px 10px;
+    margin-right: 20px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    padding: 5px;
+    font-size: 0.9em;
+}
+
+.search-button {
+    background: none;
+    border: none;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+/* Perfil de usuario */
+.user-profile {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.user-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.username {
+    color: #333;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 210px;
+    background-color: #fff;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    position: fixed;
+    top: 50px; /* Depende de la altura real del header (50-70px) */
+    left: -250px;
+    height: 100%;
+    transition: left 0.3s ease;
+    overflow-y: auto; /* Permite scroll en pantallas pequeñas */
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+.sidebar nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar nav ul li {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    font-size: 1em;
+}
+
+.sidebar nav ul li a {
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px 20px;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar nav ul li a i {
+    font-size: 1.2em;
+    margin-right: 10px;
+}
+
+.sidebar nav ul li a:hover {
+    background-color: #049DD9;
+}
+
+.sidebar hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 10px 0;
+}
+
+/* Dropdown menú del perfil */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    min-width: 160px;
+    z-index: 1000;
+    padding: 2px 0;
+    margin-right: 25px;
+}
+
+.dropdown-menu.active {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    color: #333;
+    text-decoration: none;
+    font-size: 0.9em;
+    border-top: 1px solid #eee;
+    transition: background-color 0.3s ease;
+}
+
+.dropdown-menu a:first-child {
+    border-top: none;
+}
+
+.dropdown-menu a:hover {
+    background-color: #f9f9f9;
+}
+
+/* ====================================
+   MEDIA QUERIES PARA RESPONSIVIDAD
+   ==================================== */
+
+/* Teléfonos (max-width: 480px) */
+@media (max-width: 480px) {
+    .user-info-header {
+        padding: 10px;
+    }
+    .header-left .logo {
+        margin-left: 10px;
+        margin-right: 10px;
+        height: 36px;
+    }
+    .system-title {
+        font-size: 0.9em;
+    }
+
+    .sidebar {
+        top: 90px; 
+        /* ajusta según tu header */
+    }
+
+    .sidebar nav ul li a {
+        font-size: 0.9em;
+        padding: 8px 15px;
+    }
+    
+    .menu-toggle {
+        font-size: 1.2em;
+    }
+}
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+    .system-title {
+        font-size: 1em;
+    }
+    .header-right {
+        margin-right: 10px;
+    }
+    .search-box {
+        margin-right: 10px;
+        padding: 5px;
+    }
+    .search-box input {
+        font-size: 0.8em;
+    }
+}
+
+/* Desktop mediano (max-width: 1024px) */
+/* Si requieres ajustes específicos, agrégalos aquí. */

@@ -1,0 +1,164 @@
+:root {
+    --color-primary: #4154f1;
+    --color-secondary: #012970;
+    --color-background: #F2F2F2;
+    --color-text: #444444;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    background: var(--color-background);
+    color: var(--color-text);
+}
+
+/* Espaciado inicial */
+.push-down {
+    height: 0px;
+}
+
+/* Breadcrumb (migas de pan) */
+.breadcrumb {
+    font-size: 14px;
+    color: #666;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.breadcrumb-item {
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.breadcrumb-item span {
+    margin: 0 8px;
+    color: #333;
+    font-weight: normal;
+}
+
+.breadcrumb a {
+    color: #666;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: #333;
+}
+
+.breadcrumb .active {
+    color: #333;
+    font-weight: 600;
+}
+.perfil-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.perfil-content {
+    display: flex;
+    gap: 40px;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.perfil-avatar img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.perfil-detalles {
+    flex: 1;
+}
+
+.perfil-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--color-primary);
+    margin-bottom: 20px;
+}
+
+.tab-button {
+    padding: 10px 20px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.tab-button.active {
+    border-bottom: 2px solid var(--color-primary);
+    color: var(--color-primary);
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.perfil-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.perfil-form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.perfil-form-group label {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.perfil-form-group input[type="text"],
+.perfil-form-group input[type="email"],
+.perfil-form-group input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.guardar-btn {
+    background-color: #28a745;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.guardar-btn:hover {
+    background-color: #218838;
+}
+
+@media (max-width: 480px) {
+    .perfil-content {
+        display: revert;
+        gap: 40px;
+        background-color: #fff;
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    
+}
+
+.perfil-breadcrumb {
+    margin-bottom: 10px;
+}

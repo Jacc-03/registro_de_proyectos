@@ -1,0 +1,287 @@
+
+/* Variables de color y fuente */
+:root {
+    scroll-behavior: smooth;
+    --color-primary: #4154f1;
+    --color-secondary: #012970;
+    --color-background: #F2F2F2;
+    --color-text: #444444;
+    --color-breadcrumb: #899bbd;
+    --color-breadcrumb-hover: #51678f;
+    --color-welcome-title: #2a2a86;
+    --color-card-text: #4a4a4a;
+    --color-divider: #d1d1d1;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    background: var(--color-background);
+    color: var(--color-text);
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+a:hover {
+    color: #717ff5;
+    text-decoration: none;
+}
+
+/* Encabezados generales */
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Nunito", sans-serif;
+}
+
+/* Espaciado inicial */
+.push-down {
+    height: 0px;
+}
+
+/* Breadcrumb (migas de pan) */
+.breadcrumb {
+    font-size: 14px;
+    color: #666;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.breadcrumb-item {
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.breadcrumb-item span {
+    margin: 0 8px;
+    color: #333;
+    font-weight: normal;
+}
+
+.breadcrumb a {
+    color: #666;
+    transition: 0.3s;
+}
+
+.breadcrumb a:hover {
+    color: #333;
+}
+
+.breadcrumb .active {
+    color: #333;
+    font-weight: 600;
+}
+
+/* Contenedor principal de datos del proyecto */
+.datos-proyecto-container {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 60px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Encabezado de formulario y barra de progreso */
+.datos-form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.datos-form-header h2 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.datos-progress-container {
+    text-align: center;
+}
+
+.datos-progress-bar {
+    width: 100px;
+    height: 5px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    margin: 5px 0;
+}
+
+.datos-progress {
+    width: 30%;
+    height: 100%;
+    background-color: #65558F;
+    border-radius: 5px;
+    transition: width 0.3s ease;
+}
+
+/* Estilos de formulario y campos */
+.datos-form-group {
+    margin-top: 14px;
+}
+.datos-form-group-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.datos-form-group label {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+    margin-top: 14px;
+}
+
+.datos-form-group input[type="text"],
+.datos-form-group textarea,
+.datos-form-group select {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 14px;
+}
+
+.datos-form-group textarea {
+    resize: vertical;
+    height: 80px;
+}
+
+/* Indicadores con estilo toggle */
+.indicadores-toggle {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.toggle-button {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.toggle-button.active {
+    background-color: #0056b3;
+}
+
+.toggle-button:hover {
+    background-color: #0056b3;
+}
+
+/* Icono de información con ventana emergente */
+.info-icon {
+    cursor: pointer;
+    font-size: 16px;
+    color: #666;
+    position: relative;
+}
+
+.info-icon:hover::after {
+    content: attr(data-hover);
+    position: absolute;
+    background-color: #333;
+    color: #fff;
+    padding: 5px;
+    border-radius: 4px;
+    font-size: 12px;
+    top: -30px;
+    left: 20px;
+    white-space: nowrap;
+}
+
+/* Palabras clave del proyecto */
+.label {
+    background-color: #e0f7fa;
+    color: #00796b;
+    padding: 5px 10px;
+    border-radius: 4px;
+    display: inline-block;
+    cursor: pointer;
+    margin-top: 14px;
+}
+
+.remove-icon {
+    font-weight: bold;
+    color: red;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+/* Botón de envío */
+.datos-submit-btn {
+    background-color: #28a745;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: flex-end;
+    margin-top: 20px;
+    float: right;
+}
+
+.datos-submit-btn:hover {
+    background-color: #218838;
+}
+
+/* Modal styles */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+.modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    max-width: 90%;
+    height: auto;
+    max-height: 80%;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow-y: auto;
+    resize: both;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content h3 {
+    margin-top: 0;
+    font-size: 18px;
+    color: var(--color-primary);
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    color: #333;
+}
+
+.close-btn:hover {
+    color: #f00;
+}
+
+/* Draggable functionality for modal */
+.modal-content {
+    cursor: move;
+}

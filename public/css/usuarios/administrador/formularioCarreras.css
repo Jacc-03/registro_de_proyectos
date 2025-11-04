@@ -1,0 +1,70 @@
+/* Contenedor principal */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Formulario */
+.formulario-nueva-carrera {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Grupos de formulario */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Etiquetas */
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Campos de entrada y select */
+input[type="text"], 
+textarea, 
+select {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Campos deshabilitados */
+input[disabled] {
+    background-color: #f5f5f5;
+    color: #aaa;
+    border-color: #ddd;
+}
+
+/* Botón de guardar */
+.btn-guardar {
+    grid-column: span 2;
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    align-self: center;
+    justify-self: center;
+}
+
+.btn-guardar:hover {
+    background-color: #218838;
+}

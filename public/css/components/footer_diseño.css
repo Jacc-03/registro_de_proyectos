@@ -1,0 +1,70 @@
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-top: 2px solid #ccc;
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+/* Logo en el footer */
+.footer-logo {
+    width: 150px;
+    margin-right: 20px;
+}
+.footer-logo img {
+    width: 35px;
+    height: auto;
+}
+
+/* Texto central */
+.footer-text {
+    flex: 1;
+    text-align: center;
+    color: #333;
+}
+.footer-text p {
+    margin: 0;
+    font-size: 12px;
+    color: #333;
+}
+
+/* Información derecha (vacía) */
+.footer-info-right {
+    width: 150px;
+}
+
+/* Diseño responsivo */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-logo, .footer-info-right {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .footer-logo img {
+        width: 80px;
+    }
+}
+
+/* Ocultar footer en móvil (si así lo deseas) */
+@media (max-width: 768px) {
+    .footer-wrapper {
+        display: none; 
+    }
+}
+@media (min-width: 769px) {
+    .footer-wrapper {
+        display: block;
+    }
+}

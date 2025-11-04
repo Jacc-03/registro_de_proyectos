@@ -1,0 +1,152 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.calificacion-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    padding: 20px;
+}
+
+.breadcrumb {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.breadcrumb a {
+    color: #666;
+    text-decoration: none;
+}
+
+.breadcrumb .active {
+    font-weight: bold;
+    color: #333;
+}
+
+.calificacion-card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+.calificacion-card h3 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.form-group input[type='text'] {
+    width: 30%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cancelar {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.guardar {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cancelar:hover {
+    background-color: #c82333;
+}
+
+.guardar:hover {
+    background-color: #218838;
+}
+
+
+
+.pagetitle {
+    margin-bottom: 10px;
+}
+
+.pagetitle h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+/* Espaciado inicial */
+.push-down {
+    height: 0px;
+}
+/*--------------------------------------------------------------
+# Breadcrumb Styles
+--------------------------------------------------------------*/
+.breadcrumb {
+    font-size: 14px;
+    color: #666;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.breadcrumb-item {
+    display: inline-flex;
+    align-items: center;
+}
+
+.breadcrumb-item span {
+    margin: 0 8px;
+    color: #333;
+    font-weight: normal;
+}
+
+.breadcrumb a {
+    color: #666;
+    text-decoration: none; /* Quita el subrayado */
+    transition: 0.3s;
+}
+
+.breadcrumb a:hover {
+    color: #333;
+}
+
+.breadcrumb .active {
+    color: #333;
+    font-weight: 600;
+}
